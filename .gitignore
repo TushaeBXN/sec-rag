@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Local vector store & private corpora (never commit copyrighted books)
+chroma_db/
+data/private/
+*.pdf
+*.epub
+
+# Env
+.env
+.DS_Store

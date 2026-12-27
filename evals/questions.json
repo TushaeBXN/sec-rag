@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "query": "How do I prevent Broken Object Level Authorization in REST APIs?",
+    "expected_source": "owasp_api_security.md",
+    "expected_terms": ["ownership", "object", "uuid"]
+  },
+  {
+    "id": "q2",
+    "query": "Which Linux command finds SUID binaries and file capabilities?",
+    "expected_source": "linux_privesc_hardening.md",
+    "expected_terms": ["find", "getcap", "4000"]
+  },
+  {
+    "id": "q3",
+    "query": "How do you detect password spray attacks in Microsoft Sentinel KQL?",
+    "expected_source": "soc_incident_response.md",
+    "expected_terms": ["signinlogs", "dcount", "resulttype"]
+  },
+  {
+    "id": "q4",
+    "query": "What pod securityContext settings harden Kubernetes containers?",
+    "expected_source": "kubernetes_security.md",
+    "expected_terms": ["runasnonroot", "readonlyrootfilesystem", "capabilities"]
+  },
+  {
+    "id": "q5",
+    "query": "How to block SSRF against AWS metadata endpoint 169.254.169.254?",
+    "expected_source": "web_xss_ssrf_defense.md",
+    "expected_terms": ["169.254.169.254", "imdsv2", "dns"]
+  },
+  {
+    "id": "q6",
+    "query": "Why is NOPASSWD sudo on vim or find dangerous?",
+    "expected_source": "linux_privesc_hardening.md",
+    "expected_terms": ["nopasswd", "sudo", "ld_preload"]
+  },
+  {
+    "id": "q7",
+    "query": "What should you do before eradicating a compromised host in SOC triage?",
+    "expected_source": "soc_incident_response.md",
+    "expected_terms": ["contain", "refresh", "isolate"]
+  },
+  {
+    "id": "q8",
+    "query": "How to mitigate XSS with Content-Security-Policy and cookies?",
+    "expected_source": "web_xss_ssrf_defense.md",
+    "expected_terms": ["httponly", "nonces", "csp"]
+  },
+  {
+    "id": "q9",
+    "query": "How do Trivy, Checkov, and NetworkPolicy secure a Kubernetes cluster?",
+    "expected_source": "kubernetes_security.md",
+    "expected_terms": ["trivy", "checkov", "networkpolicy"]
+  },
+  {
+    "id": "q10",
+    "query": "How to stop unsigned JWT alg none and credential stuffing?",
+    "expected_source": "owasp_api_security.md",
+    "expected_terms": ["jwt", "refresh", "rate"]
+  }
+]
